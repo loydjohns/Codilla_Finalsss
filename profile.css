@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #00A88E; /* Teal Green */
+  color: black;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.back-arrow {
+  text-align: left;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+h2 {
+  margin: 10px 0;
+}
+h3 {
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: regular;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin: 20px auto;
+}
+
+input[type="text"],
+input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  background-color: #e0e0e0;
+  font-size: 16px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.sign-out {
+  background-color: #002B2B;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  margin-top: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+
+ 

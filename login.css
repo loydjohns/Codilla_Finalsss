@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #009e83;
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  background-color: #009e83;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  padding: 20px;
+
+
+}
+
+
+.logo img {
+  width: 160px;
+  height: 160px;
+    border-radius: 50%;
+    margin-top: 200px;
+}
+
+.logo h1 {
+  margin: 10px 0.5px;
+  font-size: 32px;
+  font-weight: bold;
+   margin-top: 10px;
+
+}
+
+.logo h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.subtitle {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.input-group {
+  margin: 15px 0;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 20px;
+  border: 1px solid #000;
+  font-size: 16px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 30px;
+  top: 10px;
+  cursor: pointer;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #003d3c;
+  color: #fff;
+  font-size: 18px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.signup {
+  margin-top: 20px;
+}
+
+.signup-btn {
+  display: inline-block;
+  background-color: #b5e2d1;
+  padding: 10px 30px;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #000;
+  font-size: 18px;
+}

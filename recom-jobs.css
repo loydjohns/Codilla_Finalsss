@@ -1,0 +1,106 @@
+.home-container {
+  background-color: #00A88E;
+  padding: 200px;
+  font-family: Arial, sans-serif;
+}
+
+.home-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.logo-icon {
+  width: 160px;
+  height: 160px;
+  margin-right: 100px;
+}
+
+.app-title {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.search-bar {
+  display: flex;
+  margin-bottom: 10px;
+   width: 560px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+
+  border: none;
+}
+
+.filter-icon {
+  margin-left: 10px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.job-tabs {
+  display: flex;
+  gap: 50px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  background-color: #bde0ee;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.section-title {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.job-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.job-card {
+  background-color: #fff;
+  width: 30%;
+  border-radius: 10px;
+  padding: 1px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: center;
+  font-size: 14px;
+}
+
+.job-card img {
+  width: 50%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.bottom-nav {
+  background-color: #004a4a;
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-around;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  font-size: 58px;
+  color: white;
+}
+
